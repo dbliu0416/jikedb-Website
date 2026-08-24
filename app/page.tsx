@@ -34,7 +34,8 @@ export default function Home() {
 				setHitokotoData(result);
 				setError(null);
 			} catch (err) {
-				setError(err.message);
+				console.error(err);
+				// setError(err.message);
 			} finally {
 				setLoading(false);
 			}
@@ -153,7 +154,8 @@ async function fetchHitokoto(): Promise<HitokotoResponse> {
     
     return data;
   } catch (error) {
-    console.error('Fetch error:', error.message);
+	console.error(error);
+    // console.error('Fetch error:', error.message);
     throw error;
   }
 }
