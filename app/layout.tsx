@@ -4,7 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "JIKE - 个人网站",
+  title: "JIKEDB - 进,无止境",
   description: "个人博客、作品集与在线工具",
 };
 
