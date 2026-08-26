@@ -1,7 +1,11 @@
+import { BackButton } from "../../components";
+
 export default function Tools() {
   return (
     <div className="max-w-4xl mx-auto px-6 py-20">
-		<h1 className="text-3xl font-bold mb-10">社区资讯</h1>
+		{/* 返回按钮 */}
+		<BackButton />
+		{/* <h1 className="text-3xl font-bold mb-10">社区资讯</h1> */}
 
 		<div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 	  

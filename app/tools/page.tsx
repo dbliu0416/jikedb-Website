@@ -1,7 +1,11 @@
+import { BackButton } from "../../components";
+
 export default function Tools() {
   return (
     <div className="max-w-4xl mx-auto px-6 py-20">
-      <h1 className="text-3xl font-bold mb-10">在线工具</h1>
+		{/* 返回按钮 */}
+		<BackButton />
+      {/* <h1 className="text-3xl font-bold mb-10">在线工具</h1> */}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
 	  
@@ -51,6 +55,19 @@ export default function Tools() {
 				<p className="text-text-secondary text-sm">
 					Unix 时间戳、北京时间、毫秒/秒级时间戳在线转换
 				</p><br/>
+				<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+				  点击跳转
+				</span>
+			</div>
+		</a>
+		
+		<a href="https://www.sojson.com/" target="_blank" rel="noopener noreferrer"
+		className="block hover:bg-gray-100 transition-colors cursor-pointer">
+			<div className="p-6 border border-border rounded-lg">
+				<h2 className="text-lg font-bold mb-3">SO JSON在线工具</h2>
+				<p className="text-text-secondary text-sm">
+					为了提供优质的在线工具而创建
+				</p>
 				<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
 				  点击跳转
 				</span>

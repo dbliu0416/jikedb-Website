@@ -1,6 +1,10 @@
+import { BackButton } from "../../components";
+
 export default function About() {
   return (
     <div className="max-w-4xl mx-auto px-6 py-20">
+      {/* 返回按钮 */}
+		  <BackButton />
       <h1 className="text-3xl font-bold mb-10">关于本网址</h1>
 
       <div className="prose prose-stone max-w-none">
