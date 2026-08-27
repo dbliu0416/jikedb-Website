@@ -105,13 +105,26 @@ export default function Tools() {
 					</span>
 				</div>
 			</a>
-			
+
 			<a href="https://www.douyin.com/" target="_blank" rel="noopener noreferrer"
 			className="block hover:bg-gray-100 transition-colors cursor-pointer">
 				<div className="p-6 border border-border rounded-lg">
 					<h2 className="text-lg font-bold mb-3">抖音</h2>
 					<p className="text-text-secondary text-sm">
 						记录美好生活
+					</p>
+					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					  点击跳转
+					</span>
+				</div>
+			</a>
+
+			<a href="https://gogoame.sumbioun.com/" target="_blank" rel="noopener noreferrer"
+			className="block hover:bg-gray-100 transition-colors cursor-pointer">
+				<div className="p-6 border border-border rounded-lg">
+					<h2 className="text-lg font-bold mb-3">午後雨</h2>
+					<p className="text-text-secondary text-sm">
+						一个网络艺术实验，有来自196个国家的100万多人访问，贡献了超过12.5万条独立条目。
 					</p>
 					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
 					  点击跳转
