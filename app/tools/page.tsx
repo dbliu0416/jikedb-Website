@@ -73,6 +73,32 @@ export default function Tools() {
 				</span>
 			</div>
 		</a>
+
+		<a href="https://www.alltoall.net/" target="_blank" rel="noopener noreferrer"
+		className="block hover:bg-gray-100 transition-colors cursor-pointer">
+			<div className="p-6 border border-border rounded-lg">
+				<h2 className="text-lg font-bold mb-3">ALL TO ALL在线格式转换</h2>
+				<p className="text-text-secondary text-sm">
+					致力于提供免费并且好用的在线转换服务。
+				</p>
+				<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+				  点击跳转
+				</span>
+			</div>
+		</a>
+
+		<a href="https://www.wenshushu.cn/" target="_blank" rel="noopener noreferrer"
+		className="block hover:bg-gray-100 transition-colors cursor-pointer">
+			<div className="p-6 border border-border rounded-lg">
+				<h2 className="text-lg font-bold mb-3">文叔叔</h2>
+				<p className="text-text-secondary text-sm">
+					文叔叔是一款可以将任意文件，简单、安全、极速传给你朋友的工具。
+				</p>
+				<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					点击跳转
+				</span>
+			</div>
+		</a>
 		
       </div>
     </div>

@@ -66,6 +66,45 @@ export default function Tools() {
 					</span>
 				</div>
 			</a>
+
+			<a href="https://keyushe.com/" target="_blank" rel="noopener noreferrer"
+			className="block hover:bg-gray-100 transition-colors cursor-pointer">
+				<div className="p-6 border border-border rounded-lg">
+					<h2 className="text-lg font-bold mb-3">科鱼社</h2>
+					<p className="text-text-secondary text-sm">
+						有趣有盼，不负生活热爱。
+					</p>
+					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					  点击跳转
+					</span>
+				</div>
+			</a>
+
+			<a href="https://www.meiriyikan.com/" target="_blank" rel="noopener noreferrer"
+			className="block hover:bg-gray-100 transition-colors cursor-pointer">
+				<div className="p-6 border border-border rounded-lg">
+					<h2 className="text-lg font-bold mb-3">每日一看</h2>
+					<p className="text-text-secondary text-sm">
+						每天10分钟，喂饱大脑，放松心情。
+					</p>
+					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					  点击跳转
+					</span>
+				</div>
+			</a>
+
+			<a href="https://chishenme.xyz/" target="_blank" rel="noopener noreferrer"
+			className="block hover:bg-gray-100 transition-colors cursor-pointer">
+				<div className="p-6 border border-border rounded-lg">
+					<h2 className="text-lg font-bold mb-3">中午吃什么</h2>
+					<p className="text-text-secondary text-sm">
+						随机解锁一个美食
+					</p>
+					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					  点击跳转
+					</span>
+				</div>
+			</a>
 			
 			<a href="https://www.douyin.com/" target="_blank" rel="noopener noreferrer"
 			className="block hover:bg-gray-100 transition-colors cursor-pointer">
