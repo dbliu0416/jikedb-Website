@@ -106,12 +106,38 @@ export default function Tools() {
 				</div>
 			</a>
 
-			<a href="https://www.douyin.com/" target="_blank" rel="noopener noreferrer"
+			<a href="https://risingstars.js.org/2025/zh" target="_blank" rel="noopener noreferrer"
 			className="block hover:bg-gray-100 transition-colors cursor-pointer">
 				<div className="p-6 border border-border rounded-lg">
-					<h2 className="text-lg font-bold mb-3">抖音</h2>
+					<h2 className="text-lg font-bold mb-3">JavaScript 明星项目</h2>
 					<p className="text-text-secondary text-sm">
-						记录美好生活
+						前端主流技术统计
+					</p>
+					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					  点击跳转
+					</span>
+				</div>
+			</a>
+
+			<a href="https://openjdk.org/projects/jdk/" target="_blank" rel="noopener noreferrer"
+			className="block hover:bg-gray-100 transition-colors cursor-pointer">
+				<div className="p-6 border border-border rounded-lg">
+					<h2 className="text-lg font-bold mb-3">OpenJDK</h2>
+					<p className="text-text-secondary text-sm">
+						Java 标准发源地
+					</p>
+					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					  点击跳转
+					</span>
+				</div>
+			</a>
+
+			<a href="https://docs.oracle.com/en/java/javase/" target="_blank" rel="noopener noreferrer"
+			className="block hover:bg-gray-100 transition-colors cursor-pointer">
+				<div className="p-6 border border-border rounded-lg">
+					<h2 className="text-lg font-bold mb-3">Java 官网文档</h2>
+					<p className="text-text-secondary text-sm">
+						Oracle 官方JDK
 					</p>
 					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
 					  点击跳转
@@ -125,6 +151,19 @@ export default function Tools() {
 					<h2 className="text-lg font-bold mb-3">午後雨</h2>
 					<p className="text-text-secondary text-sm">
 						一个网络艺术实验，有来自196个国家的100万多人访问，贡献了超过12.5万条独立条目。
+					</p>
+					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
+					  点击跳转
+					</span>
+				</div>
+			</a>
+
+			<a href="https://freenav.net/" target="_blank" rel="noopener noreferrer"
+			className="block hover:bg-gray-100 transition-colors cursor-pointer">
+				<div className="p-6 border border-border rounded-lg">
+					<h2 className="text-lg font-bold mb-3">FreeNav 免费软件导航</h2>
+					<p className="text-text-secondary text-sm">
+						精选免费 / 开源软件导航。
 					</p>
 					<span className="inline-block mt-4 text-sm text-green-700 bg-green-50px-3 hover:bg-green-100 transition-colors py-1 rounded cursor-pointer">
 					  点击跳转
