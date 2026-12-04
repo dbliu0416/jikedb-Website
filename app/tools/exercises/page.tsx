@@ -50,13 +50,13 @@ export default function ExercisesPage() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto px-6 py-20">
+    <div className="mx-auto max-w-6xl px-6 py-16 sm:py-20">
       {/* 搜索栏 */}
-      <div className="mb-8">
+      <div className="mb-6">
         <input
           type="text"
           placeholder="搜索动作名称、目标肌群、器材..."
-          className="w-full p-4 border border-border rounded-lg bg-bg-secondary text-lg focus:outline-none focus:border-text-primary"
+          className="field text-base"
           value={search}
           onChange={(e) => {
             setSearch(e.target.value);
@@ -66,13 +66,13 @@ export default function ExercisesPage() {
       </div>
 
       {/* 分类筛选 */}
-      <div className="flex flex-wrap gap-2 mb-6">
+      <div className="mb-6 flex flex-wrap gap-2">
         <button
           onClick={() => handleCategoryChange("all")}
-          className={`px-4 py-2 rounded-full text-sm border transition-colors ${
+          className={`chip ${
             category === "all"
-              ? "bg-accent text-white border-accent"
-              : "border-border text-text-secondary hover:border-text-primary"
+              ? "chip-active"
+              : ""
           }`}
         >
           全部
@@ -81,10 +81,10 @@ export default function ExercisesPage() {
           <button
             key={cat}
             onClick={() => handleCategoryChange(cat)}
-            className={`px-4 py-2 rounded-full text-sm border transition-colors ${
+            className={`chip ${
               category === cat
-                ? "bg-accent text-white border-accent"
-                : "border-border text-text-secondary hover:border-text-primary"
+                ? "chip-active"
+                : ""
             }`}
           >
             {CATEGORY_MAP[cat]}
@@ -93,35 +93,35 @@ export default function ExercisesPage() {
       </div>
 
       {/* 数量提示 */}
-      <p className="text-sm text-text-secondary mb-6">
+      <p className="mb-6 text-sm text-text-secondary">
         共 {filtered.length} 个动作
       </p>
 
       {/* 动作卡片列表 */}
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
         {paginated.map((item, index) => (
           <Link
             key={item.id}
             href={`/tools/exercises/${item.id}`}
-            className="group border border-border rounded-lg overflow-hidden hover:border-text-primary transition-colors"
+            className="card card-hover group block overflow-hidden"
             style={{ animationDelay: `${index * 0.03}s` }}
           >
-            <div className="aspect-square bg-bg-secondary relative overflow-hidden">
+            <div className="relative aspect-square overflow-hidden bg-surface-muted">
               <img
                 src={`/exercises/images/${item.image.split("/").pop()}`}
                 alt={item.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                className="h-full w-full object-cover transition-transform duration-500 ease-soft group-hover:scale-[1.03]"
                 loading="lazy"
               />
             </div>
-            <div className="p-3">
-              <h3 className="font-medium text-sm leading-tight mb-1 line-clamp-2">
+            <div className="p-3.5">
+              <h3 className="mb-1 line-clamp-2 text-sm font-medium leading-snug text-text-primary">
                 {item.name}
               </h3>
               <p className="text-xs text-text-secondary">
                 {CATEGORY_MAP[item.category] || item.category}
               </p>
-              <p className="text-xs text-text-secondary mt-1">
+              <p className="mt-1 text-xs text-text-muted">
                 {item.equipment}
               </p>
             </div>
@@ -131,21 +131,21 @@ export default function ExercisesPage() {
 
       {/* 分页 */}
       {totalPages > 1 && (
-        <div className="flex justify-center items-center gap-2 mt-10">
+        <div className="mt-10 flex items-center justify-center gap-2">
           <button
             onClick={() => setPage(Math.max(1, page - 1))}
             disabled={page === 1}
-            className="px-3 py-2 text-sm border border-border rounded disabled:opacity-30 hover:border-text-primary transition-colors"
+            className="btn-page"
           >
             上一页
           </button>
-          <span className="text-sm text-text-secondary px-4">
+          <span className="px-4 text-sm text-text-secondary">
             {page} / {totalPages}
           </span>
           <button
             onClick={() => setPage(Math.min(totalPages, page + 1))}
             disabled={page === totalPages}
-            className="px-3 py-2 text-sm border border-border rounded disabled:opacity-30 hover:border-text-primary transition-colors"
+            className="btn-page"
           >
             下一页
           </button>
@@ -153,26 +153,26 @@ export default function ExercisesPage() {
       )}
 
       {/* 版权声明 */}
-      <div className="mt-16 pt-8 border-t border-border">
-        <p className="text-xs text-text-secondary text-center">
+      <div className="mt-16 border-t border-border pt-8">
+        <p className="text-center text-xs text-text-muted">
           数据来源：
           <a
             href="https://github.com/hasaneyldrm/exercises-dataset"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline ml-1"
+            className="ml-1 underline decoration-border-strong underline-offset-4 transition-colors hover:text-accent-strong"
           >
             exercises-dataset
           </a>{" "}
           (MIT License)
         </p>
-        <p className="text-xs text-text-secondary text-center mt-1">
+        <p className="mt-1 text-center text-xs text-text-muted">
           © Gym visual —{" "}
           <a
             href="https://gymvisual.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline"
+            className="underline decoration-border-strong underline-offset-4 transition-colors hover:text-accent-strong"
           >
             https://gymvisual.com/
           </a>

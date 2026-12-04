@@ -35,29 +35,29 @@ export default function Blog() {
   const posts = getPosts();
 
   return (
-    <div className="max-w-4xl mx-auto px-6 py-20">
+    <div className="mx-auto max-w-4xl px-6 py-16 sm:py-20">
       <BackButton />
 
       {posts.length === 0 ? (
-        <p className="text-text-secondary">暂无文章，请在 content/posts/ 下添加 .mdx 文件。</p>
+        <p className="text-sm text-text-secondary">暂无文章，请在 content/posts/ 下添加 .mdx 文件。</p>
       ) : (
-        <div className="space-y-8">
+        <div className="space-y-4">
           {posts.map((post) => (
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="block group"
+              className="group block"
             >
-              <article className="py-6 border-b border-border">
-                <div className="flex justify-between items-start mb-2">
-                  <h2 className="text-xl font-medium group-hover:underline">
+              <article className="card card-hover p-6">
+                <div className="mb-1.5 flex items-start justify-between gap-4">
+                  <h2 className="text-base font-medium text-text-primary transition-colors duration-200 group-hover:text-accent-strong">
                     {post.title}
                   </h2>
-                  <time className="text-sm text-text-secondary shrink-0 ml-4">
+                  <time className="shrink-0 whitespace-nowrap pt-0.5 text-xs text-text-muted">
                     {post.date}
                   </time>
                 </div>
-                <p className="text-text-secondary">{post.excerpt}</p>
+                <p className="text-sm leading-relaxed text-text-secondary">{post.excerpt}</p>
               </article>
             </Link>
           ))}

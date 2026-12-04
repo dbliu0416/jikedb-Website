@@ -17,22 +17,22 @@ export default function Navbar() {
   const pathname = usePathname();
 
   return (
-    <nav className="sticky top-0 w-full bg-bg/80 backdrop-blur-md z-50 border-b border-border">
-		<div className="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+    <nav className="sticky top-0 z-50 w-full border-b border-border bg-surface">
+		<div className="mx-auto flex h-16 max-w-4xl items-center justify-between gap-2 px-6 sm:gap-4">
 		
 			{/* 左侧logo */}
-			<Link href="/" className="font-semibold text-lg tracking-tight">
+			<Link href="/" className="flex shrink-0 items-center">
 				<Image src="/jikedb_logo_1.png" alt="JIKE Logo" width={100} height={40} />
 			</Link>
 		
 			{/* 右侧导航 */}
-			<div className="flex items-center space-x-3">
+			<div className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto sm:gap-1">
 				{navItems.map((item) => (
 					<Link key={item.path} href={item.path}
-						className={`text-sm transition-colors px-4 py-2 rounded-md hover:bg-bg-secondary ${
+						className={`nav-link whitespace-nowrap ${
 						pathname === item.path || pathname.startsWith(item.path + "/")
-						? "text-text-primary font-bold bg-bg-secondary"
-						: "text-text-secondary hover:text-text-primary hover:bg-bg-secondary"
+						? "nav-link-active"
+						: ""
 						}`}
 					>
 						{item.name}

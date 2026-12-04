@@ -27,9 +27,9 @@ export default async function BlogPost({ params }: { params: { slug: string } })
 
   if (!post) {
     return (
-      <div className="max-w-4xl mx-auto px-6 py-20">
+      <div className="mx-auto max-w-4xl px-6 py-16 sm:py-20">
         <BackButton />
-        <h1 className="text-3xl font-bold">文章不存在</h1>
+        <h1 className="text-2xl font-semibold tracking-tight text-text-primary sm:text-3xl">文章不存在</h1>
       </div>
     );
   }
@@ -37,12 +37,12 @@ export default async function BlogPost({ params }: { params: { slug: string } })
   const htmlContent = marked(post.content);
 
   return (
-    <article className="max-w-4xl mx-auto px-6 py-20">
+    <article className="mx-auto max-w-4xl px-6 py-16 sm:py-20">
       <BackButton />
-      <h1 className="text-3xl font-bold mb-4">{post.title}</h1>
-      <time className="text-text-secondary">{post.date}</time>
+      <h1 className="text-3xl font-semibold tracking-tight text-text-primary sm:text-4xl">{post.title}</h1>
+      <time className="mt-2 block text-xs text-text-muted">{post.date}</time>
       <div
-        className="prose prose-stone max-w-none mt-10"
+        className="prose mt-10 max-w-none"
         dangerouslySetInnerHTML={{ __html: htmlContent }}
       />
     </article>
